@@ -1,5 +1,7 @@
 # NoctHost MCP server
 
+[![NoctHost MCP connector](https://glama.ai/mcp/connectors/com.nocthost/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.nocthost/mcp)
+
 Create, list, reboot and destroy cloud servers from an AI assistant.
 
 NoctHost gives you one account, one prepaid balance and one API for servers on Hetzner, Vultr, DigitalOcean, Linode and OVHcloud, plus bare metal on Cherry Servers, including NVIDIA GPU servers. Servers are billed by the hour. This is the configuration for its hosted MCP server.
@@ -106,6 +108,7 @@ There is also a resource, `nocthost://catalog` (clouds, cities, plans, OS images
 ## Links
 
 - Docs: https://nocthost.com/docs/mcp
+- Glama connector: https://glama.ai/mcp/connectors/com.nocthost/mcp
 - REST API: https://nocthost.com/docs/api
 - Guide for AI agents: https://nocthost.com/llms.txt
 - Website: https://nocthost.com
