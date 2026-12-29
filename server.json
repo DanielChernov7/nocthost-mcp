@@ -2,9 +2,21 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.nocthost/mcp",
   "title": "NoctHost",
-  "description": "Create, list and destroy hourly-billed servers on Vultr, DigitalOcean, Hetzner and Linode.",
-  "version": "1.0.0",
+  "description": "Hourly VPS, GPU and bare-metal servers on six clouds and NoctHost Cloud, from one prepaid balance.",
+  "version": "2.0.2",
   "websiteUrl": "https://nocthost.com/docs/mcp",
+  "repository": {
+    "url": "https://github.com/DanielChernov7/nocthost-mcp",
+    "source": "github",
+    "id": "1454617748"
+  },
+  "icons": [
+    {
+      "src": "https://nocthost.com/icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
   "remotes": [
     {
       "type": "streamable-http",
@@ -12,14 +24,14 @@
       "headers": [
         {
           "name": "Authorization",
-          "description": "NoctHost API key, created in the dashboard under Profile, API keys.",
-          "isRequired": true,
+          "description": "Optional. Clients that support MCP sign-in (OAuth), such as Claude and ChatGPT, connect without it: the user signs in to NoctHost and approves access. Other clients send a NoctHost API key, created in the dashboard under Profile, API keys.",
+          "isRequired": false,
           "isSecret": true,
           "value": "Bearer {api_key}",
           "variables": {
             "api_key": {
               "description": "API key starting with nh_ (Profile, API keys at nocthost.com).",
-              "isRequired": true,
+              "isRequired": false,
               "isSecret": true,
               "placeholder": "nh_..."
             }
